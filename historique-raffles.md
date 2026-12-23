@@ -92,3 +92,4 @@ Genere automatiquement par `scripts/check-raffles.mjs`, du plus recent au plus a
 | 2026-12-15 13:11 UTC | Nike | Nike Air Foamposite Pro “Dr. Doom” Returns After a Decade in the Shadows | $240 | December 18, 2026 | [Lien](https://www.topsandbottomsusa.com/blogs/new-look/nike-air-foamposite-pro-dr-doom-release-details) |
 | 2026-12-16 06:54 UTC | Nike | Nike Kobe 6 Protro “Coals” Turns Christmas Coal Into a Basketball Statement | $190 | December 26, 2026 | [Lien](https://www.topsandbottomsusa.com/blogs/new-look/nike-kobe-6-protro-coals-release-details) |
 | 2026-12-21 21:28 UTC | Nike | Nike Mind 001 Starts 2027 With Six New Colorways | $95 | January 1, 2027 | [Lien](https://www.topsandbottomsusa.com/blogs/new-look/nike-mind-001-colorways-2027) |
+| 2026-12-23 23:57 UTC | Nike | Nike Mind 002 Takes a New Approach to Pregame Footwear | $145 | January 1, 2027 | [Lien](https://www.topsandbottomsusa.com/blogs/new-look/nike-mind-002-colorways-2027) |
